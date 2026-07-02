@@ -3,6 +3,7 @@
 ♠️ Ace Team - Simple Points Bot
 """
 
+import os
 import discord
 from discord.ext import commands
 from discord.ui import Button, View
@@ -11,10 +12,12 @@ import string
 import sqlite3
 from datetime import datetime
 
+
 # ============================================
 #  CONFIGURATION
 # ============================================
-TOKEN = "MTM4NDUwMDQ3MzQ1MjY5NTU2Mw.G6rmO4.LwGv4eLElcGIEPvtyZGSuZsROaOTcrurcOhNQU"
+TOKEN = os.getenv("TOKEN")
+
 
 # ============================================
 #  POINTS SYSTEM (بسيط)
